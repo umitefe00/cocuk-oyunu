@@ -1,0 +1,101 @@
+
+<!DOCTYPE html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+    <title>BİLSEM ÇOCUK AKADEMİSİ</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              'kid-blue': '#4FACFE',
+              'kid-cyan': '#00F2FE',
+              'kid-orange': '#FE944F',
+              'kid-yellow': '#FEC84F',
+              'kid-green': '#4FFE94',
+              'kid-purple': '#A64FFE',
+              'kid-red': '#FE4F4F',
+              'bg-soft': '#f0f9ff',
+            },
+            fontFamily: {
+              sans: ['Verdana', 'sans-serif'],
+            },
+            boxShadow: {
+              'neu': '8px 8px 16px #d1d9e6, -8px -8px 16px #ffffff',
+              'neu-inset': 'inset 8px 8px 16px #d1d9e6, inset -8px -8px 16px #ffffff',
+              'neu-sm': '5px 5px 10px #d1d9e6, -5px -5px 10px #ffffff',
+              'pop': '0 10px 20px rgba(0,0,0,0.1)',
+            }
+          }
+        }
+      }
+    </script>
+    <style>
+      body {
+        touch-action: none; /* Prevent pull-to-refresh on mobile */
+        user-select: none;
+        -webkit-user-select: none;
+        overflow: hidden;
+        background-color: #f0f9ff;
+      }
+      
+      /* Animations */
+      @keyframes bounce-small {
+        0%, 100% { transform: translateY(0); }
+        50% { transform: translateY(-10px); }
+      }
+      .animate-bounce-small {
+        animation: bounce-small 2s infinite;
+      }
+
+      @keyframes celebrate {
+        0% { transform: scale(1); }
+        50% { transform: scale(1.2) rotate(10deg); }
+        100% { transform: scale(1); }
+      }
+      .animate-celebrate {
+        animation: celebrate 0.5s ease-in-out;
+      }
+
+      @keyframes shake {
+        0%, 100% { transform: translateX(0); }
+        25% { transform: translateX(-5px); }
+        75% { transform: translateX(5px); }
+      }
+      .animate-shake {
+        animation: shake 0.3s ease-in-out;
+      }
+
+      /* Canvas specific */
+      canvas {
+        touch-action: none;
+      }
+
+      /* Custom Scrollbar for coding queue if needed */
+      .no-scrollbar::-webkit-scrollbar {
+        display: none;
+      }
+      .no-scrollbar {
+        -ms-overflow-style: none;
+        scrollbar-width: none;
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react": "https://aistudiocdn.com/react@^19.2.0",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/",
+    "react/": "https://aistudiocdn.com/react@^19.2.0/"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body>
+    <div id="root" class="h-screen w-screen overflow-hidden flex flex-col"></div>
+  <script type="module" src="/index.tsx"></script>
+</body>
+</html>
